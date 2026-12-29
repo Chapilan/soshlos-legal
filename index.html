@@ -110,7 +110,7 @@
 <body>
   <main>
     <article>
-      <!-- Продакшн-версия 1.0 (бесплатный релиз, без RuStore Pay и аналитических SDK).
+      <!-- Продакшн-версия 1.0 (бесплатный релиз, без RuStore Pay, рекламы и аналитических SDK).
            Перед публикацией обновлений проверить соответствие списка SDK фактической сборке APK. -->
 
       <h1>Политика конфиденциальности приложения «Сошлось»</h1>
@@ -183,16 +183,11 @@
         Сам факт скачивания, обновления и оценки Приложения регулируется правилами и политикой конфиденциальности RuStore / VK:
         <a href="https://www.rustore.ru/help/legal/privacy-policy" rel="noopener noreferrer">rustore.ru/help/legal/privacy-policy</a>.
       </p>
-      <!-- Сверено с gradle/libs.versions.toml и app/core build.gradle.kts: аналитические и рекламные SDK (Firebase, AppMetrica, Google Play Services, ru.rustore.sdk:metrics, ru.ok.tracer) НЕ подключены. -->
+      <!-- Сверено с gradle/libs.versions.toml и app/core build.gradle.kts: аналитические, рекламные и платёжные SDK (Firebase, AppMetrica, Google Play Services, ru.rustore.sdk:metrics, ru.ok.tracer, ru.rustore.sdk:pay) НЕ подключены. -->
       <p>
-        В Приложении <strong>не используются</strong> сторонние рекламные сети, аналитические счётчики
-        и сторонние SDK сбора телеметрии сбоев. Сетевой обмен (<code>Ktor / OkHttp</code>) используется
+        В Приложении <strong>не используются</strong> сторонние рекламные сети, аналитические счётчики,
+        платёжные модули и сторонние SDK сбора телеметрии сбоев. Сетевой обмен (<code>Ktor / OkHttp</code>) используется
         исключительно по вашей инициативе при обращении к подключённому вами Яндекс.Диску или WebDAV-серверу.
-      </p>
-      <p>
-        В сборке для RuStore может технически присутствовать модуль интеграции с платёжным SDK
-        <code>ru.rustore.sdk:pay</code> (<code>core:billing</code>); в бесплатной версии 1.0 встроенные
-        покупки и подписки не активированы и оплата не запрашивается.
       </p>
 
       <!--
